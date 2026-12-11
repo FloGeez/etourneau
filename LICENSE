@@ -25,8 +25,8 @@ requires the author's written consent: florian.etourneau@gmail.com.
 
 2. THE CODE — MIT LICENSE
 
-The code in this repository is under the MIT license: the scripts (scripts/), the starling (starling/*.js)
-and the murmuration (murmuration/*.js), and the code of the demo pages.
+The code in this repository is under the MIT license: the scripts (scripts/), the starling (starling/*.js),
+the murmuration (murmuration/*.js), the terminal (terminal/*.js), and the code of the demo pages.
 
 The license covers the code, not what it draws: the identity's paths and values it contains remain
 subject to part 1. To reuse the code, replace them with your own.
@@ -55,4 +55,5 @@ subject to part 1. To reuse the code, replace them with your own.
 
 The third-party names and logos mentioned or depicted (MaxDS, BPGO, former employers, GitHub, LinkedIn…)
 belong to their owners; they appear here for reference. The Bricolage Grotesque and JetBrains Mono fonts
-are under the SIL Open Font License and loaded from Google Fonts, not redistributed.
+are under the SIL Open Font License and loaded from Google Fonts; one weight of Bricolage Grotesque (800) ships in
+terminal/, under that license (terminal/OFL.txt).

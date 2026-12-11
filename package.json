@@ -1,7 +1,7 @@
 {
   "name": "etourneau",
-  "version": "1.0.1",
-  "description": "Florian Etourneau's brand: the amethyst starling, as files and code. Tokens, the articulated starling, the murmuration, and the drawings.",
+  "version": "1.1.0",
+  "description": "Florian Etourneau's brand: the amethyst starling, as files and code. Tokens, the articulated starling, the murmuration, the drawings, and the brand in a terminal.",
   "author": "Florian Etourneau",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
@@ -18,6 +18,8 @@
     "./tokens.json": "./tokens/tokens.json",
     "./starling": "./starling/index.js",
     "./murmuration": "./murmuration/index.js",
+    "./terminal": "./terminal/index.js",
+    "./terminal/*": "./terminal/*",
     "./logo/*": "./logo/*",
     "./icons/*": "./icons/*",
     "./illustrations/*": "./illustrations/*",
@@ -29,6 +31,7 @@
     "tokens/tokens.json",
     "starling/*.js",
     "murmuration/*.js",
+    "terminal",
     "logo",
     "icons/*.svg",
     "illustrations",
@@ -36,7 +39,8 @@
     "favicon"
   ],
   "dependencies": {
-    "@flogeez/murmuration": "^0.1.6"
+    "@flogeez/murmuration": "^0.2.0",
+    "opentype.js": "^2.0.0"
   },
   "scripts": {
     "tokens": "node scripts/tokens.mjs",
