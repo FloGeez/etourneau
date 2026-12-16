@@ -5,6 +5,7 @@
      const flock = createFlock({ font });
      flock.step({ time, columns, rows, pointer }); flock.draw((column, row, char, colour) => …); flock.write('bonjour');
      flock.form('starling');   // a shape of etourneau/murmuration, by name
+     flock.wire({ instant: true });   // perched on a wire at the foot of the frame; flock.still(): nothing moves
      const bird = logo(11);    // the starling 11 cells high: { columns, rows, chars, colors } */
 import { createBraille } from '@flogeez/murmuration/braille';
 import { createLettering } from '@flogeez/murmuration/lettering';
